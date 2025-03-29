@@ -1,3 +1,4 @@
+```mermaid
 graph LR;
 settings["settings"]:::transparentNode
 general_settings["general_settings"]:::transparentNode
@@ -234,4 +235,4 @@ delete --> delete
 confirm_delete["confirm_delete<br/><img src='https://storage.googleapis.com/pruebasautomatizadas-ghost/settings/07 - delete/01 - delete/01 - confirm_delete.PNG' width='100'/>"]:::transparentNode
 click confirm_delete "https://storage.googleapis.com/pruebasautomatizadas-ghost/settings/07 - delete/01 - delete/01 - confirm_delete.PNG"
 delete --> confirm_delete
-classDef transparentNode fill:#2d2d2d,color:white,stroke:#333,stroke-width:2px,rx:10,ry:10;
+```
